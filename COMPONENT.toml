@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-users"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "users(1)-compatible user/group identity tool"
+upstream = []
+
+[contract]
+provides = ["users"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "users integration tests green"
+next_milestone = "Maintained"
