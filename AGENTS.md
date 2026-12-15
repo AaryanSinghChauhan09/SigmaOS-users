@@ -23,4 +23,8 @@ cargo fmt --check
 
 ## Component notes
 
-- users(1)-compatible user/group identity tool
+- users(1)-compatible logged-in user listing: faithful port of GNU
+  coreutils users — gnulib readutmp semantics (384-byte struct utmp,
+  USER_PROCESS filter, trailing-space trim, CHECK_PIDS liveness on the
+  default file), sorted duplicate-preserving output, locale-quoted
+  extra-operand diagnostic, and locale-aware --help.
