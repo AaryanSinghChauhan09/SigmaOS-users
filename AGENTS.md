@@ -28,3 +28,7 @@ cargo fmt --check
   USER_PROCESS filter, trailing-space trim, CHECK_PIDS liveness on the
   default file), sorted duplicate-preserving output, locale-quoted
   extra-operand diagnostic, and locale-aware --help.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-users-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
