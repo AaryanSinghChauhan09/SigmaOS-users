@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  users
+- Provides:  `users`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
