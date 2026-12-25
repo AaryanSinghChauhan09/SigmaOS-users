@@ -12,13 +12,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** skills: add Debian/Mint parity, testing, and docs/security AI agent skills (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-users.git
 - **Unpushed commits:** 0
-- **Registry:** declared in COMPONENTS.toml
+- **Registry:** NOT in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** users
 - **Depends on:** —
